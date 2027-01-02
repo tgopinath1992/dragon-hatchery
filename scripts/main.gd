@@ -359,7 +359,7 @@ func _tab_lines() -> void:
 		h.add_child(p)
 		words(h, full_name(d), BT.t("line.%d" % i) if got else BT.t("line.want"))
 		if got:
-			h.add_child(title("✓", 36, col("good")))
+			h.add_child(title(BT.t("ui.done"), 24, col("good")))
 
 func _tab_home() -> void:
 	if game.can_move():

@@ -137,5 +137,6 @@
  "goal.fed": "Feed babies {n} times",
  "goal.hatched": "Hatch {n} eggs",
  "goal.lines": "Found a new dragon line",
- "goal.errands": "Bring {n} eggs from errands"
+ "goal.errands": "Bring {n} eggs from errands",
+ "ui.done": "Done"
 }
