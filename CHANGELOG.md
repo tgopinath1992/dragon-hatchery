@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1 - 2027-01-02
+The keeper and the visitors are now people. A calmer home lets the dragons stand out.
+
 ## 0.2.0 - 2027-01-02
 The dragons are now real 3D. Turn their home with your finger and see them from all sides. The autopilot now also moves to the next home by itself.
 

@@ -112,8 +112,8 @@ func _build() -> void:
 			slab(Vector3(0, -0.14, 0), Vector3(140, 1, 140), Color("689a46"))
 			_disc(6.0, Color("78a84e"), -0.02)
 			_disc(4.6, Color("c4b07a"), 0.0)
-			for i in 26:
-				var a := i * TAU / 26.0
+			for i in 13:
+				var a := i * TAU / 13.0
 				still("mount" if i % 3 == 0 else "hill", Vector3(sin(a) * (34 + i % 4 * 3), -0.4, cos(a) * (34 + i % 4 * 3)), a, 9.0 if i % 3 == 0 else 7.0)
 		_:
 			air(Color("3a5cc8"), Color("ffd2e4"), Color("c8d8f0"), 0.8, 0.5)
@@ -122,13 +122,13 @@ func _build() -> void:
 			_disc(6.0, Color("b8c6e0"), -0.02)
 			_disc(4.7, Color("8a98c0"), 0.0)
 			_disc(4.4, Color("98a8d0"), 0.02)
-			for i in 20:
-				var a := i * TAU / 20.0
+			for i in 11:
+				var a := i * TAU / 11.0
 				still("mount", Vector3(sin(a) * (32 + i % 4 * 3), -2.0, cos(a) * (32 + i % 4 * 3)), a, 9.0 + i % 3 * 2.0, Color("dce8ff"))
-	for i in 34:
+	for i in 14:
 		var a := i * 2.4
-		var r := 6.6 + 0.16 * i
-		var what: String = {"cave": ["spike", "rock", "crystal", "ruby"], "valley": ["tree", "bush", "flower", "grass", "pine", "rock"], "peak": ["snowpine", "snowrock", "crystal", "snowpine"]}[s][i % (6 if s == "valley" else 4)]
+		var r := 6.9 + 0.36 * i
+		var what: String = {"cave": ["spike", "rock", "crystal", "ruby"], "valley": ["tree", "bush", "pine", "rock"], "peak": ["snowpine", "snowrock", "crystal", "snowpine"]}[s][i % 4]
 		if s != "cave" or i > 3:
 			still(what, Vector3(sin(a) * r, -0.14, cos(a) * r), a, {"tree": 1.5, "pine": 1.7, "snowpine": 1.7, "spike": 1.6, "flower": 0.9}.get(what, 1.2))
 	for i in game.nests():

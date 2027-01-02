@@ -43,7 +43,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/dragon-hatchery",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -84,6 +84,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The keeper and the visitors are now people. A calmer home lets the dragons stand out.",
     "The dragons are now real 3D. Turn their home with your finger and see them from all sides. The autopilot now also moves to the next home by itself.",
     "First playable version, small on purpose."
   ],

@@ -91,5 +91,6 @@ m = Model('sign'); m.cyl(.05, .8, (0, 0, 0), WOOD, n=8); m.box((.9, .4, .08), (0
 m = Model('coinpile'); [m.cyl(.14, .05, (.2 * math.cos(i * 2.4) * (i > 0), .04 * (i // 3), .2 * math.sin(i * 2.4) * (i > 0)), '#ffc62e', n=14, mat=METAL, bevel=.01) for i in range(9)]
 def torch(m): m.cyl(.03, .6, (.42, .35, .2), WOOD, n=8, joint=HAND); m.ball((.08, .14, .08), (.42, 1.02, .2), '#ff9a2a', mat=GLOW, joint=HAND)
 def tray(m): m.box((.5, .05, .34), (.2, .5, .36), WOOD, bevel=.02, joint=HAND); [m.ball((.07, .05, .1), (.1 + .12 * i, .58, .36), '#6ac8f0', joint=HAND) for i in range(3)]
-biped('keeper', 'badger', '#5a8a4a', '#4a3f38', hat=leafband, hold=tray); biped('warden', 'goat', '#a85a3a', '#4a3f50', hold=torch, scarf='#ffd24a'); biped('guest1', 'mouse', '#ffc83a', '#4a5a80', hat=cap('#e8584a')); biped('guest2', 'rabbit', '#7ab8e8', '#4a5a90', scarf='#e8584a'); biped('guest3', 'pig', '#e87ab0', '#5a4a80', hat=straw)
+human('keeper', '#8a5432', '#1c1210', '#5a8a4a', '#4a3f38', 'curly', hat='band', hatc='#ffd24a', hold=tray); human('warden', '#c98a5a', '#dcdcd6', '#a85a3a', '#4a3f50', hold=torch, beard='#dcdcd6', wide=1.12)
+human('guest1', '#e8b48a', '#5a3018', '#ffc83a', '#4a5a80', hat='cap', hatc='#e8584a', tall=.82); human('guest2', '#f0c8a4', '#e0a848', '#7ab8e8', '#7ab8e8', 'tail', skirt=True); human('guest3', '#a8683e', '#1c1210', '#e87ab0', '#5a4a80', hat='straw')
 save(HERE + '/../assets/models.bin')

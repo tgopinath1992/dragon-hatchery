@@ -1,4 +1,4 @@
-# Status: 0.2.0, small playable version
+# Status: 0.2.1, small playable version
 
 ## In the game
 Warm the eggs, feed the young and raise a family of dragons. Breeding is a puzzle and not a lottery: the first parent gives the shape, the second gives the markings, and the two colours mix like paint. Send dragons out for wild eggs, move from a cave to a mountain sanctuary, and raise all twelve dragon lines.
