@@ -4,7 +4,7 @@
   "name": "Dragon Hatchery",
   "tagline": "Hatch, raise and breed dragons.",
   "description": "Warm eggs, raise young dragons and solve a colour puzzle: the first parent gives the shape, the second the markings, and two colours mix like paint.",
-  "overview": "It starts with one red dragon and one egg in a cave at sunset. Tap the egg to keep it warm, feed the little one that hatches, and soon you have a pair. Then the puzzle begins: the first parent gives the shape, the second gives the markings, and the two colours mix like paint, so red and yellow make orange. Nothing is left to luck. Send grown dragons out for wild eggs, move from the cave to a mountain sanctuary, and raise all twelve lines. Dragons fly in and out, breathe fire and play while you watch, and the keeper can do the daily work for you. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
+  "overview": "It starts with one red dragon and one egg in a cave at sunset. Tap the egg to keep it warm, feed the little one that hatches, and soon you have a pair. Then the puzzle begins: the first parent gives the shape, the second gives the markings, and the two colours mix like paint, so red and yellow make orange. Nothing is left to luck. Send grown dragons out for wild eggs, move from the cave to a mountain sanctuary, and raise all twelve lines. Dragons fly in and out, breathe fire and play while you watch, and the keeper can do the daily work for you. It runs in the browser and has not been tested on many phones yet. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Casual",
@@ -53,7 +53,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "beta",
+  "status": "live",
   "forKids": true,
   "ageRange": "7+",
   "devices": [
