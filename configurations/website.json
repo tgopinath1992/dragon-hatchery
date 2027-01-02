@@ -43,7 +43,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/dragon-hatchery",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -68,7 +68,7 @@
     "Twelve dragon lines to raise",
     "Five homes, from a cave to a mountain sanctuary",
     "Dragons that fly, breathe fire and play",
-    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "1×, 2× and 4× speed",
     "Nobody is ever sold or lost",
     "Saves on your device, with no login"
   ],
@@ -84,8 +84,9 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "You play by hand now: the Auto button is gone. Everything you buy still works for you. The speed button stays.",
     "The keeper and the visitors are now people. A calmer home lets the dragons stand out.",
-    "The dragons are now real 3D. Turn their home with your finger and see them from all sides. The autopilot now also moves to the next home by itself.",
+    "The dragons are now real 3D. Turn their home with your finger and see them from all sides.",
     "First playable version, small on purpose."
   ],
   "accessibility": [

@@ -23,7 +23,7 @@ var dragons: Array = []
 ## Numbers of the finished lines.
 var lines: Array = []
 var _next_id := 1
-## Seconds that a nest has been empty, for the autopilot.
+## Seconds that a nest has been empty, for the steady player in the tests.
 var idle := 0.0
 var _needed := {}
 var _worth := {}
@@ -336,7 +336,7 @@ func _step(t: Array, n: int, have: Dictionary, soon: Dictionary, from: Dictionar
 			return {"pair": [x, d]}
 	return {}
 
-## One small piece of work for the autopilot: warm, feed, buy, and after a while breed or send
+## One small piece of work of a steady player, for the tests: warm, feed, buy, and after a while breed or send
 ## somebody out. It leaves moving home to the player. Returns what it did, and for whom.
 func help(seconds: float, patience := 9.0) -> Array:
 	for d in dragons:

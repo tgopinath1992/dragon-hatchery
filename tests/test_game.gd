@@ -123,7 +123,7 @@ func test_offline() -> void:
 	near(v, g.rate() * 1800.0, 0.1)
 	ok(g.eggs[0].done < 1.0, "hatching waits for you")
 
-## The autopilot with the big decisions, at normal speed.
+## A steady player with the big decisions, at normal speed.
 func test_pacing() -> void:
 	seed(5)
 	var g := DragonGame.new()

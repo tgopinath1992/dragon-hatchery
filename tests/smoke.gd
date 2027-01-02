@@ -7,6 +7,8 @@ func _ready() -> void:
 	main.game.home = 4
 	main.game.wallet.add("coins", 1e9)
 	for i in 900:
+		if i % 4 == 0:
+			play(main)
 		main._process(0.2)
 		main.view._process(0.2)
 		main.air._process(0.2)
@@ -51,3 +53,19 @@ func _ready() -> void:
 	ok = ok and main.list.get_child_count() > 4
 	print("SMOKE ", "ok" if ok else "FAILED")
 	get_tree().quit(0 if ok else 1)
+
+## A steady player: one small step at a time, only things a player can do.
+func play(main: BTShell) -> void:
+	main.game.help(0.8)
+	buy(main, main.game.upgrades, 0.4)
+	if main.goals.is_done():
+		main.take_goal()
+
+## Buys the cheapest upgrade, as a player would, when it costs at most this share of the purse.
+func buy(main: BTShell, levels: BTLevels, share: float) -> void:
+	var best := ""
+	for id in levels.defs:
+		if not levels.is_maxed(id) and (best == "" or levels.next_cost(id) < levels.next_cost(best)):
+			best = id
+	if best != "" and levels.next_cost(best) <= main.game.wallet.get_amount("coins") * share and levels.buy(best, main.game.wallet):
+		main.game.stats.add("buys")
