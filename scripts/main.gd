@@ -119,27 +119,6 @@ func _make_stage() -> Control:
 func _worth() -> float:
 	return game.rate()
 
-func _auto() -> void:
-	var did := game.help(0.35)
-	match did[0] if not did.is_empty() else "":
-		"fed":
-			view.cheer(did[1].id)
-			view.fed.emit(did[1], view.place_of(did[1].id))
-		"warmed": view.glow(did[1])
-		"bred":
-			BT.audio.play("buy")
-			if tab == "pairs":
-				open_tab(tab)
-		"sent", "freed":
-			BT.audio.play("good", 0.9, 0.6)
-			if tab in ["errands", "pairs"]:
-				open_tab(tab)
-	if auto_buy(game.upgrades, 0.4):
-		game.stats.add("buys")
-
-func _big() -> Callable:
-	return _move if game.can_move() and game.wallet.get_amount("coins") >= float(game.cfg.homes[game.home + 1].cost) else Callable()
-
 func _make_hud() -> void:
 	_money = dark_panel()
 	hud.add_child(_money)

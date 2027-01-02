@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.2 - 2027-01-02
+You play by hand now: the Auto button is gone. Everything you buy still works for you. The speed button stays.
+
 ## 0.2.1 - 2027-01-02
 The keeper and the visitors are now people. A calmer home lets the dragons stand out.
 
