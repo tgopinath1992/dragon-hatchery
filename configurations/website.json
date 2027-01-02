@@ -1,0 +1,56 @@
+{
+  "id": "p08",
+  "slug": "dragon-hatchery",
+  "name": "Dragon Hatchery",
+  "tagline": "Hatch, raise and breed dragons.",
+  "description": "Hatch, raise and breed dragons. Visible traits pass from parents to young, so breeding is a puzzle and not a lottery.",
+  "overview": "Dragon Hatchery is a planned game in the Progression Universe. Warm eggs, care for hatchlings, send grown dragons on errands for rarer eggs. You climb step by step: one cave nest to a mountain sanctuary with every dragon line. What makes it different: visible traits pass from parents to young, so breeding is a puzzle and not a lottery. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "category": "Progression Universe",
+  "alsoIn": [
+    "Casual",
+    "Simulation"
+  ],
+  "tags": [
+    "fantasy",
+    "cozy",
+    "progression"
+  ],
+  "coverImage": "/games/dragon-hatchery/card.jpg",
+  "screenshots": [],
+  "trailerUrl": null,
+  "gameUrl": null,
+  "googlePlayUrl": null,
+  "appStoreUrl": null,
+  "sourceUrl": "https://github.com/tgopinath1992/dragon-hatchery",
+  "version": "0.0.0",
+  "updatedDate": "2027-01-02",
+  "playerMode": [
+    "single"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "difficulty": "Easy",
+  "difficultyLevels": [],
+  "featured": false,
+  "status": "coming-soon",
+  "forKids": true,
+  "ageRange": "7+",
+  "devices": [
+    "Web",
+    "Mobile web",
+    "Tablet",
+    "Desktop"
+  ],
+  "features": [
+    "Hatch and care for young dragons",
+    "Traits you can see pass from parents to young",
+    "Breeding as a puzzle, not a lottery",
+    "From one cave nest to a mountain sanctuary"
+  ],
+  "howToPlay": [
+    "Warm eggs, care for hatchlings, send grown dragons on errands for rarer eggs.",
+    "One cave nest to a mountain sanctuary with every dragon line.",
+    "Visible traits pass from parents to young, so breeding is a puzzle and not a lottery."
+  ],
+  "accent": "#B45CE0"
+}
