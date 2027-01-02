@@ -75,14 +75,14 @@ func _on_hatched(d: Dictionary) -> void:
 	BT.audio.play("crack")
 	BT.haptics.pulse(40)
 	view.sync()
-	view.burst(view.place_of(d.id) - Vector2(0, 60), DragonLooks.SWATCH[d.color], 24)
-	view.say(view.place_of(d.id) - Vector2(0, 90), BT.t("egg.hatched"), Color("ffe9a8"))
+	view.burst(view.place_of(d.id) + Vector3(0, 1.1, 0), DragonLooks.SWATCH[d.color], 24)
+	view.say(view.place_of(d.id) + Vector3(0, 1.6, 0), BT.t("egg.hatched"), Color("ffe9a8"))
 	if game.stats.value("hatched") == 1:
 		later(dragon_popup.bind(d, BT.t("egg.new"), full_name(d), BT.t("tip.baby"), true))
 
 func _on_grown(d: Dictionary) -> void:
 	BT.audio.play("good", 1.15)
-	view.burst(view.place_of(d.id) - Vector2(0, 60), DragonLooks.SWATCH[d.color], 24)
+	view.burst(view.place_of(d.id) + Vector3(0, 1.1, 0), DragonLooks.SWATCH[d.color], 24)
 	var i := game.line_of(d)
 	if i >= 0:
 		game.found(d)
@@ -102,16 +102,16 @@ func _make_stage() -> Control:
 	view = DragonStage.new()
 	view.game = game
 	view.font = heading
-	view.warmed.connect(func(_p: Vector2) -> void:
+	view.warmed.connect(func(_p: Vector3) -> void:
 		BT.audio.play("warm", randf_range(0.9, 1.15), 0.6)
 		BT.haptics.pulse(6))
-	view.fed.connect(func(d: Dictionary, p: Vector2) -> void:
+	view.fed.connect(func(d: Dictionary, p: Vector3) -> void:
 		BT.audio.play("eat", randf_range(0.95, 1.2), 0.7)
 		if d.meals >= 0:
-			view.say(p - Vector2(0, 90), "%d/%d" % [d.meals, game.meals_needed(d)], Color("b9ffc4")))
-	view.petted.connect(func(d: Dictionary, p: Vector2) -> void:
+			view.say(p + Vector3(0, 1.5, 0), "%d/%d" % [d.meals, game.meals_needed(d)], Color("b9ffc4")))
+	view.petted.connect(func(d: Dictionary, p: Vector3) -> void:
 		BT.audio.play("eat", 0.7, 0.4)
-		view.say(p - Vector2(0, 120), full_name(d), Color("ffe9a8"))
+		view.say(p + Vector3(0, 1.9, 0), full_name(d), Color("ffe9a8"))
 		if tab == "pairs":
 			_choose(d.id))
 	return view
@@ -136,6 +136,9 @@ func _auto() -> void:
 				open_tab(tab)
 	if auto_buy(game.upgrades, 0.4):
 		game.stats.add("buys")
+
+func _big() -> Callable:
+	return _move if game.can_move() and game.wallet.get_amount("coins") >= float(game.cfg.homes[game.home + 1].cost) else Callable()
 
 func _make_hud() -> void:
 	_money = dark_panel()
@@ -188,7 +191,7 @@ func _update() -> void:
 		_coin_wait = 2.2
 		var grown := game.dragons.filter(game.is_ready)
 		if not grown.is_empty():
-			fly_coins(view.place_of(grown.pick_random().id) - Vector2(0, 70), 3)
+			fly_coins(view.spot(view.place_of(grown.pick_random().id) + Vector3(0, 1.2, 0)), 3)
 	_rate.text = BT.t("hud.rate", {"n": BTNumber.short(game.rate())})
 	_money.reset_size()
 	_name.text = BT.t("home." + game.cfg.homes[game.home].id)

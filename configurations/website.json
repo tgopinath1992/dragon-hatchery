@@ -19,22 +19,22 @@
   "screenshots": [
     {
       "src": "/games/dragon-hatchery/screen-desktop.jpg",
-      "alt": "Young dragons and two bright eggs in a cave at sunset, with the pairs list",
+      "alt": "Young dragons of many colours around two big eggs on a green ledge",
       "kind": "desktop"
     },
     {
       "src": "/games/dragon-hatchery/screen-desktop-2.jpg",
-      "alt": "Red, blue, green and purple dragons on a green ledge by a waterfall",
+      "alt": "Dragons and eggs in the snowy mountain sanctuary",
       "kind": "desktop"
     },
     {
       "src": "/games/dragon-hatchery/screen-phone.jpg",
-      "alt": "Young dragons and two bright eggs in a cave at sunset, with the pairs list, on a phone",
+      "alt": "Young dragons of many colours around two big eggs on a green ledge, on a phone",
       "kind": "phone"
     },
     {
       "src": "/games/dragon-hatchery/screen-phone-2.jpg",
-      "alt": "Red, blue, green and purple dragons on a green ledge by a waterfall, on a phone",
+      "alt": "Dragons and eggs in the snowy mountain sanctuary, on a phone",
       "kind": "phone"
     }
   ],
@@ -43,7 +43,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/dragon-hatchery",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -63,6 +63,7 @@
     "Desktop"
   ],
   "features": [
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
     "A breeding puzzle with no luck in it",
     "Twelve dragon lines to raise",
     "Five homes, from a cave to a mountain sanctuary",
@@ -83,6 +84,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The dragons are now real 3D. Turn their home with your finger and see them from all sides. The autopilot now also moves to the next home by itself.",
     "First playable version, small on purpose."
   ],
   "accessibility": [

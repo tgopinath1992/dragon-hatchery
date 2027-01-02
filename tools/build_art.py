@@ -64,5 +64,5 @@ names = ["drake", "serpent", "winged", "horned", "baby_drake", "baby_serpent", "
 for im, n in zip(cells("dragon-sheet.webp", 4, 2, 384, 4, low=True), names): save(im, f"dragons/{n}.webp", 90)
 names = ["egg", "egg_cracked", "nest", "ember", "bowl", "fish", "map", "saddle", "coins", "book", "brazier", "crystal"]
 for im, n in zip(cells("dragon-things.webp", 4, 3, 256, 4), names): save(im, f"things/{n}.webp")
-for n in ["cave", "valley", "peak"]: scene(f"dragon-{n}.webp", f"places/{n}.webp")
+# The painted places stay in documentation/originals: the game shows a 3D scene instead.
 brand(.49, .5, .95, 1, "things/egg.webp")
