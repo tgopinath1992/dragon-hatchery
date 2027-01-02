@@ -4,6 +4,31 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Dragon Hatchery: an adorable emerald baby dragon with big amber eyes climbing out of a cracked glowing egg in a warm nest in the centre, surrounded by other patterned eggs in ruby, sapphire and gold; a crystal cave around the nest, and a mountain valley with a large friendly dragon flying in the distance. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "dragon-sheet": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 8 separate friendly dragons in a strict grid of 4 columns and 2 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Every dragon is coloured ONLY in bright emerald green with a lighter green belly, green horns and green wings, all facing LEFT in three-quarter view, full body, sitting or standing. Row 1, grown dragons: a stocky round drake with small wings; a long slender serpent dragon, coiled, no wings; an elegant dragon with very large raised wings; a sturdy dragon with a big crown of horns. Row 2, the baby of each one in the same order: a chubby baby drake; a tiny coiled baby serpent; a baby with oversized wings; a baby with little horn buds. Premium stylised 3D mobile game art, chunky rounded shapes, big kind eyes, rich painterly materials, light from above, crisp silhouettes. No people, no text, no letters, no grid lines, no watermark."
+  },
+  "dragon-things": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate objects in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a whole dragon egg with raised scales, coloured ONLY in bright emerald green; the same emerald green dragon egg with glowing cracks; an empty round nest of woven twigs; a glowing orange ember stone. Row 2: a wooden bowl of red berries; a silver fish; a rolled treasure map with a red ribbon; a brown leather flying saddle bag. Row 3: a pile of gold coins; a thick open spell book with blank pages; a hanging brass brazier with fire; a blue crystal cluster. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no watermark."
+  },
+  "dragon-cave": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: the inside of a cosy dragon cave seen straight on; the lower half is a broad, flat, empty floor of smooth warm stone; blue and purple crystals and hanging vines only at the left and right edges; a round cave mouth in the upper middle shows distant mountains at golden hour. Calm, empty, uncluttered middle and foreground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No dragons, no eggs, no people, no text, no letters, no watermark."
+  },
+  "dragon-valley": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a hidden green valley ledge for dragons seen straight on; the lower half is a broad, flat, empty ledge of short grass and warm stone; mossy rocks and giant ferns only at the left and right edges; behind it a deep valley with a winding river, tall cliffs and soft afternoon light. Calm, empty, uncluttered middle and foreground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No dragons, no eggs, no people, no text, no letters, no watermark."
+  },
+  "dragon-peak": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a grand mountain sanctuary terrace above the clouds seen straight on; the lower half is a broad, flat, empty terrace of pale stone with soft moss; carved stone arches with flowering vines only at the left and right edges; behind it a waterfall, floating rocks and snowy peaks under a bright morning sky. Calm, empty, uncluttered middle and foreground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No dragons, no eggs, no people, no text, no letters, no watermark."
   }
  }
 }

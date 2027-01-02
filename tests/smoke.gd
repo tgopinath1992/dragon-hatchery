@@ -1,8 +1,46 @@
 extends Node
+## Opens the real game without a screen and uses every tab and pop-up.
 func _ready() -> void:
-	var main: Control = load("res://scenes/main.tscn").instantiate()
+	var main: BTShell = load("res://scenes/main.tscn").instantiate()
 	add_child(main)
 	await get_tree().process_frame
-	var ok := main.get_child_count() > 0
+	main.game.home = 4
+	main.game.wallet.add("coins", 1e9)
+	for i in 900:
+		main._process(0.2)
+		main.view._process(0.2)
+		main.air._process(0.2)
+		main.close_popup()
+	main._queue.clear()
+	var ok: bool = main.game.stats.value("hatched") > 3 and main.game.stats.value("errands") > 0 and main.game.stats.value("buys") > 0
+	print(main.game.stats.values, main.goals.number)
+	ok = ok and main.goals.number > 0
+	main.air._gift = {}
+	main.air.bring_gift()
+	ok = ok and main.air.touch(main.air.gift_place())
+	main.set_speed(4)
+	main.set_speed(1)
+	main._key(KEY_SPACE)
+	var grown: Array = main.game.dragons.filter(main.game.is_ready)
+	main._pair = [0, 0]
+	main._choose(grown[0].id)
+	main._choose(grown[1].id)
+	for t in main.tabs:
+		main.open_tab(t)
+		main._update()
+		await get_tree().process_frame
+		ok = ok and main.list.get_child_count() > 0
+	main._came_back(4000.0)
+	main.ask_reset()
+	await get_tree().process_frame
+	main.close_popup()
+	BT.settings.set_value("high_contrast", true)
+	BT.settings.set_value("large_text", true)
+	BT.settings.set_value("reduced_motion", true)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	main.view._process(0.1)
+	main.open_tab("more")
+	ok = ok and main.list.get_child_count() > 4
 	print("SMOKE ", "ok" if ok else "FAILED")
 	get_tree().quit(0 if ok else 1)

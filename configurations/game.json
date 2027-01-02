@@ -1,0 +1,298 @@
+{
+ "offline_cap_hours": 8,
+ "homes": [
+  {
+   "id": "cave",
+   "cost": 0,
+   "space": 4,
+   "nests": 1,
+   "scene": "cave"
+  },
+  {
+   "id": "hollow",
+   "cost": 150,
+   "space": 6,
+   "nests": 2,
+   "scene": "cave"
+  },
+  {
+   "id": "ledge",
+   "cost": 2500,
+   "space": 8,
+   "nests": 2,
+   "scene": "valley"
+  },
+  {
+   "id": "falls",
+   "cost": 32000,
+   "space": 10,
+   "nests": 3,
+   "scene": "valley"
+  },
+  {
+   "id": "peak",
+   "cost": 260000,
+   "space": 12,
+   "nests": 3,
+   "scene": "peak"
+  }
+ ],
+ "shapes": [
+  {
+   "id": "drake",
+   "worth": 1
+  },
+  {
+   "id": "serpent",
+   "worth": 1.5
+  },
+  {
+   "id": "winged",
+   "worth": 2.2
+  },
+  {
+   "id": "horned",
+   "worth": 3
+  }
+ ],
+ "colors": [
+  {
+   "id": "red",
+   "tier": 0
+  },
+  {
+   "id": "yellow",
+   "tier": 0
+  },
+  {
+   "id": "blue",
+   "tier": 0
+  },
+  {
+   "id": "orange",
+   "tier": 1
+  },
+  {
+   "id": "green",
+   "tier": 1
+  },
+  {
+   "id": "purple",
+   "tier": 1
+  },
+  {
+   "id": "silver",
+   "tier": 2
+  },
+  {
+   "id": "gold",
+   "tier": 3
+  }
+ ],
+ "tier_worth": [
+  1,
+  4,
+  14,
+  45
+ ],
+ "marks": [
+  {
+   "id": "plain",
+   "worth": 1
+  },
+  {
+   "id": "striped",
+   "worth": 1.6
+  },
+  {
+   "id": "starry",
+   "worth": 2.4
+  }
+ ],
+ "errands": [
+  {
+   "id": "lake",
+   "home": 0,
+   "time": 30,
+   "egg": [
+    "serpent",
+    "blue",
+    "plain"
+   ]
+  },
+  {
+   "id": "cliff",
+   "home": 1,
+   "time": 45,
+   "egg": [
+    "winged",
+    "yellow",
+    "plain"
+   ]
+  },
+  {
+   "id": "jungle",
+   "home": 2,
+   "time": 70,
+   "egg": [
+    "horned",
+    "red",
+    "striped"
+   ]
+  },
+  {
+   "id": "stars",
+   "home": 3,
+   "time": 100,
+   "egg": [
+    "drake",
+    "blue",
+    "starry"
+   ]
+  }
+ ],
+ "lines": [
+  [
+   "serpent",
+   "red",
+   "plain"
+  ],
+  [
+   "drake",
+   "purple",
+   "plain"
+  ],
+  [
+   "winged",
+   "orange",
+   "plain"
+  ],
+  [
+   "serpent",
+   "green",
+   "plain"
+  ],
+  [
+   "horned",
+   "purple",
+   "striped"
+  ],
+  [
+   "winged",
+   "red",
+   "striped"
+  ],
+  [
+   "drake",
+   "silver",
+   "plain"
+  ],
+  [
+   "serpent",
+   "orange",
+   "striped"
+  ],
+  [
+   "horned",
+   "green",
+   "starry"
+  ],
+  [
+   "winged",
+   "silver",
+   "starry"
+  ],
+  [
+   "serpent",
+   "gold",
+   "striped"
+  ],
+  [
+   "horned",
+   "gold",
+   "starry"
+  ]
+ ],
+ "upgrades": [
+  {
+   "id": "brazier",
+   "base_cost": 40,
+   "growth": 3.2,
+   "max_level": 4,
+   "currency": "coins"
+  },
+  {
+   "id": "bowl",
+   "base_cost": 90,
+   "growth": 3.4,
+   "max_level": 5,
+   "currency": "coins"
+  },
+  {
+   "id": "saddle",
+   "base_cost": 160,
+   "growth": 3.4,
+   "max_level": 5,
+   "currency": "coins"
+  },
+  {
+   "id": "fame",
+   "base_cost": 60,
+   "growth": 2.6,
+   "max_level": 14,
+   "currency": "coins"
+  }
+ ],
+ "achievements": [
+  {
+   "id": "hatch1",
+   "stat": "hatched",
+   "goal": 1
+  },
+  {
+   "id": "hatch10",
+   "stat": "hatched",
+   "goal": 10
+  },
+  {
+   "id": "hatch40",
+   "stat": "hatched",
+   "goal": 40
+  },
+  {
+   "id": "errand5",
+   "stat": "errands",
+   "goal": 5
+  },
+  {
+   "id": "mix",
+   "stat": "tier",
+   "goal": 1
+  },
+  {
+   "id": "silver",
+   "stat": "tier",
+   "goal": 2
+  },
+  {
+   "id": "gold",
+   "stat": "tier",
+   "goal": 3
+  },
+  {
+   "id": "lines6",
+   "stat": "lines",
+   "goal": 6
+  },
+  {
+   "id": "lines12",
+   "stat": "lines",
+   "goal": 12
+  },
+  {
+   "id": "peak",
+   "stat": "home",
+   "goal": 4
+  }
+ ]
+}

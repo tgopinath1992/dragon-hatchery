@@ -1,20 +1,28 @@
 {
- "id": "dragon-hatchery",
- "title": "Dragon Hatchery",
- "slug": "dragon-hatchery",
- "order": 8,
- "tagline": "Hatch, raise and breed dragons.",
- "category": "Progression Universe",
- "tags": [
-  "Fantasy",
-  "Cozy"
- ],
- "version": "0.0.0",
- "status": "planned",
- "android_package": "com.baniantree.dragonhatchery",
- "platforms": [],
- "languages": [
-  "en"
- ],
- "accessibility": []
+  "id": "dragon-hatchery",
+  "title": "Dragon Hatchery",
+  "slug": "dragon-hatchery",
+  "order": 8,
+  "tagline": "Hatch, raise and breed dragons.",
+  "category": "Progression Universe",
+  "tags": [
+    "Fantasy",
+    "Cozy"
+  ],
+  "version": "0.1.0",
+  "status": "vertical-slice",
+  "android_package": "com.baniantree.dragonhatchery",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "languages": [
+    "en"
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }

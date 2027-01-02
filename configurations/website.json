@@ -3,8 +3,8 @@
   "slug": "dragon-hatchery",
   "name": "Dragon Hatchery",
   "tagline": "Hatch, raise and breed dragons.",
-  "description": "Hatch, raise and breed dragons. Visible traits pass from parents to young, so breeding is a puzzle and not a lottery.",
-  "overview": "Dragon Hatchery is a planned game in the Progression Universe. Warm eggs, care for hatchlings, send grown dragons on errands for rarer eggs. You climb step by step: one cave nest to a mountain sanctuary with every dragon line. What makes it different: visible traits pass from parents to young, so breeding is a puzzle and not a lottery. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "Warm eggs, raise young dragons and solve a colour puzzle: the first parent gives the shape, the second the markings, and two colours mix like paint.",
+  "overview": "It starts with one red dragon and one egg in a cave at sunset. Tap the egg to keep it warm, feed the little one that hatches, and soon you have a pair. Then the puzzle begins: the first parent gives the shape, the second gives the markings, and the two colours mix like paint, so red and yellow make orange. Nothing is left to luck. Send grown dragons out for wild eggs, move from the cave to a mountain sanctuary, and raise all twelve lines. Dragons fly in and out, breathe fire and play while you watch, and the keeper can do the daily work for you. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Casual",
@@ -16,13 +16,34 @@
     "progression"
   ],
   "coverImage": "/games/dragon-hatchery/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/dragon-hatchery/screen-desktop.jpg",
+      "alt": "Young dragons and two bright eggs in a cave at sunset, with the pairs list",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/dragon-hatchery/screen-desktop-2.jpg",
+      "alt": "Red, blue, green and purple dragons on a green ledge by a waterfall",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/dragon-hatchery/screen-phone.jpg",
+      "alt": "Young dragons and two bright eggs in a cave at sunset, with the pairs list, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/dragon-hatchery/screen-phone-2.jpg",
+      "alt": "Red, blue, green and purple dragons on a green ledge by a waterfall, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://dragon-hatchery-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/dragon-hatchery",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -32,7 +53,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": true,
   "ageRange": "7+",
   "devices": [
@@ -42,15 +63,32 @@
     "Desktop"
   ],
   "features": [
-    "Hatch and care for young dragons",
-    "Traits you can see pass from parents to young",
-    "Breeding as a puzzle, not a lottery",
-    "From one cave nest to a mountain sanctuary"
+    "A breeding puzzle with no luck in it",
+    "Twelve dragon lines to raise",
+    "Five homes, from a cave to a mountain sanctuary",
+    "Dragons that fly, breathe fire and play",
+    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "Nobody is ever sold or lost",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Warm eggs, care for hatchlings, send grown dragons on errands for rarer eggs.",
-    "One cave nest to a mountain sanctuary with every dragon line.",
-    "Visible traits pass from parents to young, so breeding is a puzzle and not a lottery."
+    "Tap an egg to keep the dot in the green.",
+    "Feed the young until they are grown.",
+    "Choose two parents and watch what their egg will be.",
+    "Send dragons out for new colours, then move to a bigger home."
   ],
-  "accent": "#B45CE0"
+  "accent": "#B45CE0",
+  "iconImage": "/games/dragon-hatchery/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/dragon-hatchery/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }
